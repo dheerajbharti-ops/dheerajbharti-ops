@@ -1,0 +1,34 @@
+# Dheeraj Bharti
+
+Operations leader. I take an operation I do not know yet, learn it from first principles, redesign it, then tune it until it runs well.
+I determine how much technology an operation actually needs, then lead the implementation until it works in the field.
+
+## What I have done
+
+- Owned the requirement for a cyber range, from concept to deployment: what it had to teach, how deep the build should go, and when it was good enough to field.
+- Ran operations for a large organisation, and set how its technology was used day to day.
+- Built and run [Vitaran](https://github.com/dheerajbharti-ops/vitaran), the operations portal for my own LPG gas agency: deliveries, godown stock, cashless settlement and statutory registers, on phones in the field.
+
+## Pinned
+
+| Repo | What it does | Status |
+|---|---|---|
+| [vitaran](https://github.com/dheerajbharti-ops/vitaran) | Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
+| [agent-buildlock](https://github.com/dheerajbharti-ops/agent-buildlock) | A small advisory lock so two or more machines working in one file-synced folder do not overwrite each other. One file, Python standard library only. Quick start, demo and tests included. | Ready |
+| backup-coverage-check | Checks that what you think is backed up is actually covered, and tells you what is not. | Coming |
+
+Each home-lab tool is small, tested, and came out of a failure I actually had. Nothing here shows my real setup; diagrams use a reference setup.
+
+## Writing
+
+A short series about running your own family's photos and videos at home, and what that takes. Each piece ends on what it means for the person deciding: how much to trust, how little control is enough, what the threats are, and what you get back. Starting January 2027.
+
+## How I think
+
+- Right-size it. Enough control to be safe, no more than the problem needs.
+- Own the requirement. Say what the thing must do, then hold the build to that.
+- Governance is a topic I care about and a way of thinking, not a badge.
+
+## Find me
+
+- LinkedIn: [linkedin.com/in/dheeraj-b-065668419](https://www.linkedin.com/in/dheeraj-b-065668419)
