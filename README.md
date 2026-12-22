@@ -13,23 +13,23 @@ I determine how much technology an operation actually needs, then lead the imple
 
 | Repo | What it does | Status |
 |---|---|---|
-| [vitaran](https://github.com/dheerajbharti-ops/vitaran) | Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
-| [prashikshan-os](https://github.com/dheerajbharti-ops/prashikshan-os) | Offline school and coaching-institute management: lesson plans with an approval step, weekly timetables, batches and teacher workload, on one server with no internet needed. Django + PostgreSQL. | Live |
-| [small-shop-stack](https://github.com/dheerajbharti-ops/small-shop-stack) | A right-sized online shop for one person: static site and one Supabase project, Stripe checkout, point-of-sale page, row-level security, health check and encrypted backups. | Live |
+| [Vitaran](https://github.com/dheerajbharti-ops/vitaran) | **Optimising LPG Distributorship Operations.** Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
+| [Prashikshan OS](https://github.com/dheerajbharti-ops/prashikshan-os) | **Organising the Chaos of Training.** Offline school and coaching-institute management: lesson plans with an approval step, weekly timetables, batches and teacher workload, on one server with no internet needed. Django + PostgreSQL. | Live |
+| [Small Shop Stack](https://github.com/dheerajbharti-ops/small-shop-stack) | **Right-Sized E-Commerce for a One-Person Shop.** A right-sized online shop for one person: static site and one Supabase project, Stripe checkout, point-of-sale page, row-level security, health check and encrypted backups. | Live |
 
-## Case study
+## Home lab
 
 | Repo | What it shows | Status |
 |---|---|---|
-| [home-lab-case-study](https://github.com/dheerajbharti-ops/home-lab-case-study) | How one household need became a working home lab: the options I weighed, what I bought, deferred and left out, and what I got wrong. | Live |
+| [Home Lab](https://github.com/dheerajbharti-ops/home-lab-case-study) | **Self-Hosted Architecture, Grown from One Need.** Services, zones, access rules and backups for a self-hosted home, with the thinking that connects them. Based on my own lab, with parts changed for security. | Live |
 
 ## Home-lab tools
 
 | Repo | What it does | Status |
 |---|---|---|
-| [agent-buildlock](https://github.com/dheerajbharti-ops/agent-buildlock) | A small advisory lock so two or more machines working in one file-synced folder do not overwrite each other. One file, Python standard library only. Quick start, demo and tests included. | Ready |
+| [Agent Buildlock](https://github.com/dheerajbharti-ops/agent-buildlock) | **Stops AI Agents Overwriting Each Other.** A small advisory lock so two or more machines working in one file-synced folder do not overwrite each other. One file, Python standard library only. Quick start, demo and tests included. | Ready |
 
-Each home-lab tool is small, tested, and came out of a failure I actually had. Code and sample setups here are reference examples. The case study records real decisions, with identifying details left out.
+Each home-lab tool is small, tested, and came out of a failure I actually had. Code and sample setups here are reference examples. The home lab architecture is based on my own, with the layout and some parts changed for security.
 
 ## Writing
 
