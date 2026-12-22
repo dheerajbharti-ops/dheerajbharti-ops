@@ -11,6 +11,8 @@ I determine how much technology an operation actually needs, then lead the imple
 
 ## Projects
 
+I build small working systems with AI and other new technology, so I can judge where it brings real gains, where it doesn't, and where a person must still decide.
+
 | Repo | What it does | Status |
 |---|---|---|
 | [Vitaran](https://github.com/dheerajbharti-ops/vitaran) | **Optimising LPG Distributorship Operations.** Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
