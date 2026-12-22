@@ -5,7 +5,7 @@ I determine how much technology an operation actually needs, then lead the imple
 
 ## What I have done
 
-- Owned the requirement for a cyber range, from concept to deployment: what it had to teach, how deep the build should go, and when it was good enough to field.
+- Owned the requirement for a cyber range, from build to deployment: what it had to teach, how deep the build should go, and when it was good enough to field.
 - Ran operations for a large organisation, and set how its technology was used day to day.
 - Built and run [Vitaran](https://github.com/dheerajbharti-ops/vitaran), the operations portal for my own LPG gas agency: deliveries, godown stock, cashless settlement and statutory registers, on phones in the field.
 
