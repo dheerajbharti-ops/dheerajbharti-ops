@@ -9,13 +9,17 @@ I determine how much technology an operation actually needs, then lead the imple
 - Ran operations for a large organisation, and set how its technology was used day to day.
 - Built and run [Vitaran](https://github.com/dheerajbharti-ops/vitaran), the operations portal for my own LPG gas agency: deliveries, godown stock, cashless settlement and statutory registers, on phones in the field.
 
-## Pinned
+## Projects
 
 | Repo | What it does | Status |
 |---|---|---|
 | [vitaran](https://github.com/dheerajbharti-ops/vitaran) | Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
+
+## Home-lab tools
+
+| Repo | What it does | Status |
+|---|---|---|
 | [agent-buildlock](https://github.com/dheerajbharti-ops/agent-buildlock) | A small advisory lock so two or more machines working in one file-synced folder do not overwrite each other. One file, Python standard library only. Quick start, demo and tests included. | Ready |
-| backup-coverage-check | Checks that what you think is backed up is actually covered, and tells you what is not. | Coming |
 
 Each home-lab tool is small, tested, and came out of a failure I actually had. Nothing here shows my real setup; diagrams use a reference setup.
 
