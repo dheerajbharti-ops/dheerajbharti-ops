@@ -45,4 +45,5 @@ A short series about running your own family's photos and videos at home, and wh
 
 ## Find me
 
+- About me: [dheerajbharti.pages.dev](https://dheerajbharti.pages.dev/)
 - LinkedIn: [linkedin.com/in/dheeraj-b-065668419](https://www.linkedin.com/in/dheeraj-b-065668419)
