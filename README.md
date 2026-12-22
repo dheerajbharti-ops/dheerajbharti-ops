@@ -15,7 +15,7 @@ I determine how much technology an operation actually needs, then lead the imple
 |---|---|---|
 | [Vitaran](https://github.com/dheerajbharti-ops/vitaran) | **Optimising LPG Distributorship Operations.** Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
 | [Prashikshan OS](https://github.com/dheerajbharti-ops/prashikshan-os) | **Organising the Chaos of Training.** Offline school and coaching-institute management: lesson plans with an approval step, weekly timetables, batches and teacher workload, on one server with no internet needed. Django + PostgreSQL. | Live |
-| [Small Shop Stack](https://github.com/dheerajbharti-ops/small-shop-stack) | **Right-Sized E-Commerce for a One-Person Shop.** A right-sized online shop for one person: static site and one Supabase project, Stripe checkout, point-of-sale page, row-level security, health check and encrypted backups. | Live |
+| [One-Person E-Commerce Stack](https://github.com/dheerajbharti-ops/one-person-ecommerce-stack) | **Right-Sized Online Selling for a One-Person Business.** A right-sized online shop for one person: static site and one Supabase project, Stripe checkout, point-of-sale page, row-level security, health check and encrypted backups. | Live |
 
 ## Home lab
 
