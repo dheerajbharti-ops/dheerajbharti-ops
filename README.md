@@ -17,13 +17,19 @@ I determine how much technology an operation actually needs, then lead the imple
 | [prashikshan-os](https://github.com/dheerajbharti-ops/prashikshan-os) | Offline school and coaching-institute management: lesson plans with an approval step, weekly timetables, batches and teacher workload, on one server with no internet needed. Django + PostgreSQL. | Live |
 | [small-shop-stack](https://github.com/dheerajbharti-ops/small-shop-stack) | A right-sized online shop for one person: static site and one Supabase project, Stripe checkout, point-of-sale page, row-level security, health check and encrypted backups. | Live |
 
+## Case study
+
+| Repo | What it shows | Status |
+|---|---|---|
+| [home-lab-case-study](https://github.com/dheerajbharti-ops/home-lab-case-study) | How one household need became a working home lab: the options I weighed, what I bought, deferred and left out, and what I got wrong. | Live |
+
 ## Home-lab tools
 
 | Repo | What it does | Status |
 |---|---|---|
 | [agent-buildlock](https://github.com/dheerajbharti-ops/agent-buildlock) | A small advisory lock so two or more machines working in one file-synced folder do not overwrite each other. One file, Python standard library only. Quick start, demo and tests included. | Ready |
 
-Each home-lab tool is small, tested, and came out of a failure I actually had. Nothing here shows my real setup; diagrams use a reference setup.
+Each home-lab tool is small, tested, and came out of a failure I actually had. Code and sample setups here are reference examples. The case study records real decisions, with identifying details left out.
 
 ## Writing
 
