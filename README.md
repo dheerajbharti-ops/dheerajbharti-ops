@@ -14,6 +14,7 @@ I determine how much technology an operation actually needs, then lead the imple
 | Repo | What it does | Status |
 |---|---|---|
 | [vitaran](https://github.com/dheerajbharti-ops/vitaran) | Free, mobile-first operations portal for LPG gas agencies in India. Vite + Supabase, demo mode included. | Live |
+| [prashikshan-os](https://github.com/dheerajbharti-ops/prashikshan-os) | Offline school and coaching-institute management: lesson plans with an approval step, weekly timetables, batches and teacher workload, on one server with no internet needed. Django + PostgreSQL. | Live |
 
 ## Home-lab tools
 
